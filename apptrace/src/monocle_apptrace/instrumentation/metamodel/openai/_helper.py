@@ -27,6 +27,7 @@ logger = logging.getLogger(__name__)
 # Mapping of URL substrings to provider names
 URL_MAP = {
     "deepseek.com": "deepseek",
+    "integrate.api.nvidia.com": "nvidia",
     # add more providers here as needed
 }
 

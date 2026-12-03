@@ -17,6 +17,7 @@ logger = logging.getLogger(__name__)
 # Registry mapping client detection functions → entity_type
 CLIENT_ENTITY_MAP = {
     "deepseek": "inference.deepseek",
+    "nvidia": "inference.nvidia",
     # add more clients in future
 }
 

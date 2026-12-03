@@ -292,6 +292,7 @@ MAP_ATTRIBUTES_TO_SPAN_SUBTYPE = {
 
 PROVIDER_BASE_URLS = {
     "deepseek": "https://api.deepseek.com",
+    "nvidia": "https://integrate.api.nvidia.com/v1",
     # Add more providers here later
 }
 
